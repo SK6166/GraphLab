@@ -1,0 +1,11 @@
+prefix=C:/Program Files (x86)/GraphLab
+exec_prefix=${prefix}
+includedir=C:/Program Files (x86)/GraphLab/include
+libdir=C:/Program Files (x86)/GraphLab/lib
+
+Name: Yaml-cpp
+Description: A YAML parser and emitter for C++
+Version: 0.9.0
+Requires:
+Libs: -L${libdir} -lyaml-cpp
+Cflags: -I${includedir}

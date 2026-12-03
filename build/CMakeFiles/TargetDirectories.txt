@@ -1,0 +1,9 @@
+D:/Graph/build/CMakeFiles/GraphLab.dir
+D:/Graph/build/CMakeFiles/ALL_BUILD.dir
+D:/Graph/build/CMakeFiles/ZERO_CHECK.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/Experimental.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/Nightly.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/Continuous.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/NightlyMemoryCheck.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/yaml-cpp.dir
+D:/Graph/build/vendor/yaml-cpp/CMakeFiles/ALL_BUILD.dir

@@ -1,0 +1,10 @@
+^D:\GRAPH\BUILD\CMAKEFILES\A8E5ADC213534D98A1AACF31D33A272B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Graph -BD:/Graph/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Graph/build/GraphLab.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
